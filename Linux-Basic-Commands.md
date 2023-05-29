@@ -14,7 +14,7 @@ uname -r
 ```
 
 Printing all the information of operating system (uname -a) [a means all details]
-``
+```
 paikerabbas@Paikers-MBP ~ % uname -a
 Darwin Paikers-MBP.fritz.box 20.6.0 Darwin Kernel Version 20.6.0: Thu Sep 29 20:15:11 PDT 2022; root:xnu-7195.141.42~1/RELEASE_X86_64 x86_64
 ```
